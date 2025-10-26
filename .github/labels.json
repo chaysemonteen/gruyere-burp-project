@@ -1,0 +1,14 @@
+﻿[
+  {"name":"day1","color":"ff0000","description":"Work for Day 1"},
+  {"name":"day2","color":"ff7f00","description":"Work for Day 2"},
+  {"name":"day3","color":"ffd700","description":"Work for Day 3"},
+  {"name":"day4","color":"9acd32","description":"Work for Day 4"},
+  {"name":"day5","color":"00ced1","description":"Work for Day 5"},
+  {"name":"day6","color":"1e90ff","description":"Work for Day 6"},
+  {"name":"day7","color":"8a2be2","description":"Work for Day 7"},
+  {"name":"poc","color":"b60205","description":"PoC tasks"},
+  {"name":"mitigation","color":"006b75","description":"Mitigation tasks"},
+  {"name":"docs","color":"d4c5f9","description":"Documentation"},
+  {"name":"blocked","color":"5319e7","description":"Blocked"},
+  {"name":"urgent","color":"b60205","description":"Urgent"}
+]
